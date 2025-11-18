@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Lucu & Imut Saya!</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Google Fonts: Gochi Hand (lucu/imut) dan Inter (body) -->
+    <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Menggunakan font Gochi Hand untuk judul utama agar terkesan lucu dan tulisan tangan */
+        .font-cute {
+            font-family: 'Gochi Hand', cursive;
+        }
+        /* Menggunakan Inter untuk teks biasa */
+        body {
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+        }
+        /* Gradient Background Lucu */
+        .bubbly-bg {
+            background: linear-gradient(135deg, #fbcfe8 0%, #f9a8d4 50%, #fefefe 100%);
+        }
+        /* Animasi Tombol Bouncy */
+        .bouncy-button {
+            transition: all 0.2s ease-in-out;
+        }
+        .bouncy-button:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 8px 15px rgba(236, 72, 153, 0.4);
+        }
+        .bouncy-button:active {
+            transform: translateY(1px);
+        }
+    </style>
+</head>
+<body class="bubbly-bg text-gray-800">
+
+    <!-- Kontainer Utama dengan Layout Tengah -->
+    <div class="max-w-4xl mx-auto p-4 md:p-8">
+
+        <!-- HEADER / NAVBAR -->
+        <header class="mb-10 p-4 rounded-full shadow-xl bg-white/70 backdrop-blur-sm sticky top-4 z-10">
+            <nav class="flex justify-center space-x-4 md:space-x-8 text-lg font-cute tracking-wider">
+                <a href="#home" class="text-pink-600 hover:text-pink-800 transition duration-300">🎀 Home</a>
+                <a href="#about" class="text-pink-600 hover:text-pink-800 transition duration-300">🦄 Tentang</a>
+                <a href="#skills" class="text-pink-600 hover:text-pink-800 transition duration-300">✨ Keahlian</a>
+                <a href="#projects" class="text-pink-600 hover:text-pink-800 transition duration-300">🌈 Proyek</a>
+                <a href="#contact" class="text-pink-600 hover:text-pink-800 transition duration-300">💌 Kontak</a>
+            </nav>
+        </header>
+
+        <!-- SEKSI HOME/HERO -->
+        <section id="home" class="py-16 md:py-24 text-center">
+            <div class="bg-white/80 p-8 md:p-12 rounded-3xl shadow-2xl border-4 border-pink-300">
+                <h1 class="font-cute text-6xl md:text-8xl text-pink-600 mb-4 animate-pulse">
+                    Hellooo! Saya [Citra]!
+                </h1>
+                <p class="text-xl md:text-2xl font-light mb-8">
+                    ✨ Calon Developer Paling Lucu Di Galaksi. ✨
+                </p>
+                <!-- Image Placeholder Lucu -->
+                <div class="w-32 h-32 mx-auto mb-6 bg-pink-300 rounded-full flex items-center justify-center border-4 border-white shadow-lg">
+                    <span class="text-6xl" role="img" aria-label="Kucing lucu">🐱</span>
+                </div>
+                <p class="text-lg italic text-gray-600">
+                    "Saya mengubah kopi dan ide menjadi kode. Kadang-kadang, kodenya ikutan jadi pink!"
+                </p>
+                <a href="#contact" class="inline-block mt-8 px-6 py-3 bg-pink-500 text-white font-bold rounded-full bouncy-button text-lg shadow-lg">
+                    Ayo Ngobrol! 🤩
+                </a>
+            </div>
+        </section>
+
+        <!-- SEKSI TENTANG SAYA -->
+        <section id="about" class="py-16">
+            <div class="bg-white/90 p-8 rounded-3xl shadow-xl border-l-8 border-pink-400">
+                <h2 class="font-cute text-5xl text-pink-500 mb-6 border-b-2 border-pink-200 pb-2">
+                    🦄 Siapa Sih Saya Ini?
+                </h2>
+                <p class="mb-4 text-lg">
+                    Saya adalah seorang pelajar yang penuh semangat (dan sedikit terlalu banyak minum bubble tea). Saya sedang dalam misi untuk menguasai dunia coding, satu baris kode pink setiap kalinya! Saya suka memecahkan masalah, mendesain tampilan yang eye-candy, dan tentu saja, menambahkan sentuhan humor pada setiap proyek.
+                </p>
+                <p class="text-lg">
+                    Saya percaya bahwa website tidak harus selalu kaku—mereka harus bisa bersenang-senang! Itulah mengapa portofolio ini penuh dengan keceriaan.
+                </p>
+                <div class="mt-6 text-center">
+                    <span class="inline-block bg-pink-100 text-pink-600 px-4 py-2 rounded-full text-sm font-semibold">
+                        #PecintaGradient #KodeBisaImut #SemangatBelajar
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEKSI KEAHLIAN/SKILLS -->
+        <section id="skills" class="py-16">
+            <div class="bg-white/90 p-8 rounded-3xl shadow-xl border-r-8 border-pink-400">
+                <h2 class="font-cute text-5xl text-pink-500 mb-6 border-b-2 border-pink-200 pb-2 text-right">
+                    ✨ Kotak Mainan Keahlian Saya
+                </h2>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                    <!-- Kartu Keahlian 1 -->
+                    <div class="p-4 bg-pink-200 rounded-xl shadow-md transform hover:scale-105 transition duration-300">
+                        <span class="text-4xl">💻</span>
+                        <p class="font-semibold mt-2">HTML & CSS</p>
+                        <p class="text-sm">Fondasi Utama!</p>
+                    </div>
+                    <!-- Kartu Keahlian 2 -->
+                    <div class="p-4 bg-pink-200 rounded-xl shadow-md transform hover:scale-105 transition duration-300">
+                        <span class="text-4xl">🚀</span>
+                        <p class="font-semibold mt-2">JavaScript (JS)</p>
+                        <p class="text-sm">Si Pembuat Ajaib!</p>
+                    </div>
+                    <!-- Kartu Keahlian 3 -->
+                    <div class="p-4 bg-pink-200 rounded-xl shadow-md transform hover:scale-105 transition duration-300">
+                        <span class="text-4xl">🎨</span>
+                        <p class="font-semibold mt-2">Tailwind CSS</p>
+                        <p class="text-sm">Styling Cepat & Bubbly!</p>
+                    </div>
+                    <!-- Kartu Keahlian 4 -->
+                    <div class="p-4 bg-pink-200 rounded-xl shadow-md transform hover:scale-105 transition duration-300">
+                        <span class="text-4xl">🐞</span>
+                        <p class="font-semibold mt-2">Debugging</p>
+                        <p class="text-sm">Mencari Kutu Nakal.</p>
+                    </div>
+                </div>
+                <p class="text-center mt-6 text-sm text-gray-600 italic">
+                    (Semua keahlian ini diuji coba dengan penuh keceriaan dan snack!)
+                </p>
+            </div>
+        </section>
+
+        <!-- SEKSI PROYEK -->
+        <section id="projects" class="py-16">
+            <div class="bg-white/90 p-8 rounded-3xl shadow-xl border-t-8 border-pink-400">
+                <h2 class="font-cute text-5xl text-pink-500 mb-8 border-b-2 border-pink-200 pb-2">
+                    🌈 Proyek-Proyek Menggemaskan
+                </h2>
+                
+                <!-- Grid Proyek -->
+                <div class="space-y-8">
+                    
+                    <!-- Proyek 1 -->
+                    <div class="p-6 bg-pink-100 rounded-2xl shadow-lg hover:shadow-xl transition duration-300">
+                        <h3 class="font-cute text-3xl text-pink-700 mb-2">Aplikasi 'To-Do List' Berbasis Permen</h3>
+                        <p class="text-gray-700 mb-4">
+                            To-Do List yang setiap tugasnya diselesaikan, Anda akan mendapatkan permen virtual! Dibuat menggunakan HTML, CSS, dan JavaScript murni.
+                        </p>
+                        <span class="inline-block bg-pink-300 text-pink-800 text-xs font-bold px-3 py-1 rounded-full">JS, DOM Manipulation</span>
+                        <a href="#" class="float-right text-pink-500 hover:text-pink-600 font-bold bouncy-button">Lihat Proyek ➡️</a>
+                    </div>
+                    
+                    <!-- Proyek 2 -->
+                    <div class="p-6 bg-pink-100 rounded-2xl shadow-lg hover:shadow-xl transition duration-300">
+                        <h3 class="font-cute text-3xl text-pink-700 mb-2">Kalkulator Kucing Gemoy</h3>
+                        <p class="text-gray-700 mb-4">
+                            Kalkulator yang tidak hanya menghitung, tetapi juga mengeluarkan suara 'meong' lucu setiap kali tombol ditekan. Full responsif dengan grid CSS.
+                        </p>
+                        <span class="inline-block bg-pink-300 text-pink-800 text-xs font-bold px-3 py-1 rounded-full">HTML, CSS Grid</span>
+                        <a href="#" class="float-right text-pink-500 hover:text-pink-600 font-bold bouncy-button">Lihat Proyek ➡️</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SEKSI KONTAK -->
+        <section id="contact" class="py-16">
+            <div class="bg-white/90 p-8 rounded-3xl shadow-2xl border-b-8 border-pink-400 text-center">
+                <h2 class="font-cute text-5xl text-pink-600 mb-6">
+                    💌 Kirimkan Surat Cinta (Pekerjaan)!
+                </h2>
+                <p class="text-xl mb-8">
+                    Tertarik dengan kode pink saya? Mari buat sesuatu yang fun dan awesome bersama!
+                </p>
+
+                <!-- Tombol Kontak -->
+                <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-6">
+                    <a href="mailto:emailanda@contoh.com" class="bouncy-button px-8 py-4 bg-pink-500 text-white font-bold rounded-full text-xl shadow-lg transition duration-300 hover:bg-pink-600">
+                        📧 Kirim Email
+                    </a>
+                    <a href="https://linkedin.com/in/nama-anda" target="_blank" class="bouncy-button px-8 py-4 bg-gray-600 text-white font-bold rounded-full text-xl shadow-lg transition duration-300 hover:bg-gray-700">
+                        🔗 LinkedIn
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="mt-12 text-center text-sm text-gray-600 p-4">
+            <p>&copy; 2025 Portofolio [Citra]. Dibuat dengan cinta, kode, dan banyak warna pink. 💖</p>
+        </footer>
+
+    </div>
+
+    <!-- JavaScript untuk Smooth Scrolling (Agar navigasi lebih lucu) -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Script untuk animasi pulse di judul Home
+        function animatePulse() {
+            const h1 = document.querySelector('#home h1');
+            if (!h1) return;
+            // Menghilangkan class animate-pulse setelah beberapa detik untuk menghindari over-animasi
+            setTimeout(() => {
+                h1.classList.remove('animate-pulse');
+            }, 3000);
+        }
+        window.onload = animatePulse;
+    </script>
+
+</body>
+</html>
